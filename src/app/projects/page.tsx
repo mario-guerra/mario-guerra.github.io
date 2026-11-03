@@ -23,7 +23,7 @@ const projects = [
     title: "The SOLO Protocol",
     description: "A comprehensive framework for shifting from 'vibes-based' AI coding to production-grade engineering. It orchestrates AI agents through structured Planning, Execution, Debug, and Memory loops to ensure security, maintainability, and quality.",
     tags: ["Agentic AI", "Software Architecture", "Methodology", "Prompt Engineering"],
-    imageUrl: "/images/blog/solo-protocol.png",
+    imageUrl: "/images/blog/solo-protocol/solo-protocol.png",
     githubUrl: "https://github.com/mario-guerra/solo-protocol-release",
     liveUrl: "/blog/the-solo-protocol",
     featured: false,
