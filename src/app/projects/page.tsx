@@ -16,7 +16,7 @@ const projects = [
     imageUrl: "/images/projects/orchid-image.png",
     githubUrl: "https://github.com/mario-guerra/orchid-trace",
     liveUrl: "https://orchidtrace.xyz",
-    featured: true,
+    featured: false,
   },
   {
     id: 2,
@@ -36,7 +36,7 @@ const projects = [
     imageUrl: "/images/projects/agentic-curriculum.png",
     githubUrl: "https://github.com/mario-guerra/mario-guerra.github.io",
     liveUrl: "/learn",
-    featured: true,
+    featured: false,
   },
   {
     id: 4,
