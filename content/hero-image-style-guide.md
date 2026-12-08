@@ -80,10 +80,13 @@ A brand new original 3D digital artwork in the visual render style, cozy volumet
 A brand new original 3D digital artwork in the visual render style, cozy volumetric lighting, and rich atmospheric detail of high-end Pixar animation concept art. 1:1 square aspect ratio composition. Set in a cozy retro-futuristic server workshop laboratory late at night. A detailed wooden workbench features an intricate miniature brass and glass workflow track system: glowing golden energy spheres representing transaction steps (Validate Payment, Charge, Reserve Inventory) roll along copper rails. A broken section of track automatically redirects a sphere into a glowing cyan-blue swirl retry loop, safely completing the process. Warm volumetric light rays stream from a vintage desk lamp, soft atmospheric dust motes, rich wooden textures, glowing holographic data displays, detailed brass gears, circuit boards, and vintage tech. Cinematic depth of field, 8k render.
 ```
 
-### Category D: Character-Led Narratives (Featuring Sparky the Robot)
-> **Concept:** Friendly exploration and problem-solving with the retro teal/copper robot avatar.
+### Category D: Character-Led Narratives (Featuring Sparky 73)
+> **Concept:** Friendly exploration and craftsmanship with the retro teal/copper robot avatar.
+> 
+> *For the complete visual breakdown, turnaround specs, and prompt tokens, see the dedicated [Sparky 73 Model Sheet](file:///Users/mariog/Work/mario-guerra.github.io/content/sparky-73-model-sheet.md).*
+
 ```text
-A brand new original 3D digital artwork matching the visual style, character design, and cozy cinematic lighting of Pixar concept art. 1:1 square aspect ratio composition. Features a cute retro teal and copper robot with glowing blue eyes sitting calmly in a cozy wooden workshop setting. The robot holds a glowing golden device, inspecting a intricate holographic puzzle. Cozy volumetric light beams stream through a circular window, warm lamp light, detailed wood and brass environment, shallow depth of field, rich 3D render style.
+A brand new original 3D digital artwork matching the visual style, character design, and cozy cinematic lighting of Pixar concept art. 1:1 square aspect ratio composition. Features Sparky 73: a cute retro robot with weathered patina teal and copper body, glowing circular cyan LED eyes, and 'SPARKY 73' stamped on chest, sitting calmly in a cozy wooden workshop setting. Sparky holds a glowing golden device, inspecting an intricate holographic puzzle. Cozy volumetric light beams stream through a circular window, warm lamp light, detailed wood and brass environment, shallow depth of field, rich 3D render style.
 ```
 
 ---
