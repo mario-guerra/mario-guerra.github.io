@@ -10,6 +10,16 @@ import { useState } from "react";
 const projects = [
   {
     id: 1,
+    title: "MAMBO — Mostly Autonomous, Managed Build Orchestration",
+    description: "An open-source, governed AI software factory built in Rust. Turns typed work tickets into verified draft pull requests using adversarial critique gates, hash-chained evidence, enforced spend ceilings, and policy-governed autonomy.",
+    tags: ["Agentic AI", "Rust", "Software Factory", "Governance", "Local-First"],
+    imageUrl: "/images/blog/i-built-a-software-factory/sparky-loves-mambo.jpeg",
+    githubUrl: "https://github.com/mario-guerra/mambo",
+    liveUrl: "/blog/i-built-a-software-factory",
+    featured: false,
+  },
+  {
+    id: 2,
     title: "Orchid — Orchestration Interactive Debugger",
     description: "A local-first debugger and cost management tool for AI pipelines and autonomous agents. It captures LLM/API traffic at the transport layer and records it to a local SQLite database, offering step-by-step agentic debugging via MCP and deterministic offline replay testing.",
     tags: ["Model Context Protocol", "Local-First", "AI Debugging", "Developer Tools", "SQLite"],
@@ -19,7 +29,7 @@ const projects = [
     featured: false,
   },
   {
-    id: 2,
+    id: 3,
     title: "The SOLO Protocol",
     description: "A comprehensive framework for shifting from 'vibes-based' AI coding to production-grade engineering. It orchestrates AI agents through structured Planning, Execution, Debug, and Memory loops to ensure security, maintainability, and quality.",
     tags: ["Agentic AI", "Software Architecture", "Methodology", "Prompt Engineering"],
@@ -29,7 +39,7 @@ const projects = [
     featured: false,
   },
   {
-    id: 3,
+    id: 4,
     title: "Agentic Developer Curriculum",
     description: "A structured 5-part curriculum bridging academic computer science and agentic engineering. Guides students from foundational coding loops through API design, JWT security, Docker, CI/CD deployment, and integrating agentic capabilities into local applications.",
     tags: ["Agentic AI", "FastAPI", "Docker", "DevOps", "Education", "Systems Engineering"],
@@ -39,7 +49,7 @@ const projects = [
     featured: false,
   },
   {
-    id: 4,
+    id: 5,
     title: "VibeSpec",
     description: "Vibespec is an AI-powered agent that helps you create API definitions using TypeSpec from natural language descriptions. It converts your service ideas into structured, well-documented TypeSpec definitions that are ready to implement.",
     tags: ["Azure Foundry", "Anthropic", "TypeSpec", "Python"],
@@ -49,23 +59,13 @@ const projects = [
     featured: false,
   },
   {
-    id: 5,
+    id: 6,
     title: "AI-Powered Audio Translation Service",
     description: "A translation service that converts audio recordings between languages using Azure AI services, designed with TypeSpec as the blueprint and AI-assisted development.",
     tags: ["TypeSpec", "Anthropic", "API Design", "AI-Assisted Development", "Rust"],
     imageUrl: "/images/blog/building-a-translation-service-with-typespec-and-ai-a-blueprint-approach/TypeSpec-AI-Translation-Service.jpeg",
     githubUrl: "https://github.com/mario-guerra/translation-service",
     liveUrl: "/blog/building-a-translation-service-with-typespec-and-ai-a-blueprint-approach",
-    featured: false,
-  },
-  {
-    id: 6,
-    title: "Building RAG-Enhanced Chatbots from Microsoft Teams Channel Data",
-    description: "Turn Microsoft Teams conversations into smart chatbots that automatically answer frequently asked questions, saving developer time and preserving team knowledge.",
-    tags: ["Microsoft Graph API", "Azure Foundry", "RAG", "Microsoft Teams", "Knowledge Mining"],
-    imageUrl: "/images/blog/building-intelligent-chatbots-with-microsoft-teams-data/Teams-Channel-Data-Export-Title-Pic.jpg",
-    githubUrl: "https://github.com/mario-guerra/teams-channel-content-export",
-    liveUrl: "/blog/building-intelligent-chatbots-with-microsoft-teams-data",
     featured: false,
   },
 ];
